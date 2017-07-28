@@ -1,12 +1,12 @@
 # Welcome to the FelixBots wiki page for commands!
 
 
-The default prefix for Felix is `f!` which is why this will be shown in the examples
+The default prefix for Felix is **f!** which is why this will be shown in the examples
 
 a few tips about felix 
  * you can write commands in lowercase / uppercase / mixed
  * you can write commands with more than one space between each other,<br/>
-   for example will `f!help      help` still work
+   for example will **f!help  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   help** still work
 
 
 
