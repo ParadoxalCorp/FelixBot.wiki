@@ -27,6 +27,7 @@ a few tips about felix
 ### Image 
 | Command             | Parameter                 | example            | description  |
 | ---                 | :---------------:         |   ---              |     ---      |
+| awoo | | `f!awoo` | Sends a image link of awoo image |
 | cry | | `f!cry` | Sends a image link of anime character crying | 
 | cuddle | | `f!cuddle` | Sends a image link of anime character cuddling | 
 | hug | | `f!hug` | Sends a image link of anime character hugging | 
@@ -47,7 +48,7 @@ a few tips about felix
 | manga | `manga` | `f!manga Gabriel` | Shows a list of mangas which corresponds to the search |
 | mdn | `text` | `f!mdn setter` | Show info about a javascript feature | 
 | npm | `text` | `f!npm eris` | Show info about a package | 
-| steam | `-getUser` or `getNews` | `f!steam -getUser niputi` | sends a link showing info about a user |
+| steam | | `f!steam Half-Life` | sends a embed showing a bit information about a game |
 
 
 ### Fun 
