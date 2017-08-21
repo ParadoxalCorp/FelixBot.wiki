@@ -5,7 +5,7 @@
 * [Fun](https://github.com/ParadoxOrigins/FelixBot/wiki/Fun) 
 * [Moderation](https://github.com/ParadoxOrigins/FelixBot/wiki/Moderation)
 * [Settings](https://github.com/ParadoxOrigins/FelixBot/wiki/Settings)
-* [Miscellaneous ](#) 
+* [Miscellaneous ](https://github.com/ParadoxOrigins/FelixBot/wiki/Miscellaneous)
 
 **Installation**
 * [Linux](https://github.com/ParadoxOrigins/FelixBot/wiki/Linux) 
