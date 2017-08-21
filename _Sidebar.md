@@ -10,3 +10,4 @@
 **Installation**
 * [Linux](https://github.com/ParadoxOrigins/FelixBot/wiki/Linux) 
 * [Windows](https://github.com/ParadoxOrigins/FelixBot/wiki/Windows)
+* [api keys](https://github.com/ParadoxOrigins/FelixBot/wiki/api-key)
