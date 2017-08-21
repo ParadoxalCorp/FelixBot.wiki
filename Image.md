@@ -9,3 +9,4 @@
 | kiss| | `f!kiss` | Sends a image link of anime character kissing | 
 | pat | | `f!pat` | Sends a image link of anime character patting | 
 | slap | | `f!slap` | Sends a image link of anime character slapping | 
+| image | `name` or `number` or `none` | `f!image wag` | Sends a image from the chosen category either with the name of category, categories place number or follow what the embed says | 
