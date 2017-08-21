@@ -1,5 +1,11 @@
-**commands**
-* [commands](#) 
+**Commands**
+* [Generic](https://github.com/ParadoxOrigins/FelixBot/wiki/Generic) 
+* [Image](https://github.com/ParadoxOrigins/FelixBot/wiki/Image)
+* [Utility](https://github.com/ParadoxOrigins/FelixBot/wiki/Utility)
+* [Fun](https://github.com/ParadoxOrigins/FelixBot/wiki/Fun) 
+* [Moderation](https://github.com/ParadoxOrigins/FelixBot/wiki/Moderation)
+* [Settings](https://github.com/ParadoxOrigins/FelixBot/wiki/Settings)
+* [Miscellaneous ](#) 
 
 **Installation**
 * [Linux](https://github.com/ParadoxOrigins/FelixBot/wiki/Linux) 
