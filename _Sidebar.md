@@ -1,3 +1,5 @@
+* [FAQ](https://github.com/ParadoxOrigins/FelixBot/wiki/FAQ)
+
 **Commands**
 * [Generic](https://github.com/ParadoxOrigins/FelixBot/wiki/Generic) 
 * [Image](https://github.com/ParadoxOrigins/FelixBot/wiki/Image)
