@@ -8,5 +8,11 @@ a few tips about felix
  * you can write commands with more than one space between each other,<br/>
    for example will **f!help  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   help** still work
 
+### Commands
+![Alt text](https://cdn.discordapp.com/attachments/288695210723246080/347717277380116481/unknown.png)
+### Invite link and support server
+[invite link](https://discordapp.com/oauth2/authorize?&client_id=327144735359762432&scope=bot&permissions=2146950271)
+
+[Support server](https://discord.gg/Ud49hQJ)
 
 Look at the sidebar to the right for seeing the commands and installation guides
