@@ -1,4 +1,4 @@
-# Welcome to the Felix's wiki page for commands!
+# Welcome to the Felix's wiki
 
 
 The default prefix for Felix is **f!** which is why this will be shown in the examples
