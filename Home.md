@@ -13,6 +13,6 @@ a few tips about felix
 ### Invite link and support server
 [invite link](https://discordapp.com/oauth2/authorize?&client_id=327144735359762432&scope=bot&permissions=2146950271)
 
-[Support server](https://discord.gg/b3cUC2v)
+[Support server](https://discord.gg/FmKAzg)
 
 Look at the sidebar to the right for seeing the commands and installation guides
