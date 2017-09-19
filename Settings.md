@@ -1,8 +1,9 @@
 ### Settings
 | Command             | Parameter                 | example            | description  |
 | ---                 | :---------------:         |   ---              |     ---      |
-| autorole| `-remove, -add` | `f!autorole -add NSFW` | adds a role to the self-assignable list | 
-| onjoinrole | `-remove, -current, -add` | `f!onjoinrole -add Members` <br> `f!onjoinrole` | automatically gives a role to a new user <br> Will return the list of self-assignables roles | 
-| setfarewell | `-remove, {user}, {server}` | `f!setgreetings Welcome {user} to {server} ` | sends welcome messages to the channel you used the command in |
-| setgreetings | <br> `-channel, -remove, -dm, {user}, {server}` | `f!setgreetings -channel Welcome {user} to {server} ` <br> `f!setgreetings -dm Welcome {user}, please read #rules` | sends welcome messages to the channel you used the command in <br> will send welcome message in users direct messages |
-| setprefix | `text` | `f!setprefix` | change the prefix of the bot | 
+| experience | | `f!experience` | brings up a menu where you choose the experience settings for your server |
+| onjoinrole | | `f!onjoinrole` | brings up an interactive box where you choose the roles the users get when they join the server | 
+| selfrole | | `f!selfrole` | brings up a menu where you add, remove and lists the available selfroles on the server | 
+| setfarewell | | `f!setfarewell` | brings up an interactive box where you make the farewell message |
+| setgreetings | | `f!setgreetings` | brings up an interactive box where you make the greetings message |
+| setprefix | `text` | `f!setprefix =` | change the prefix of the bot to `=` | 
