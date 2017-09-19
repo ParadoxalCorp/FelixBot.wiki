@@ -9,7 +9,7 @@ a few tips about felix
    for example will **f!help  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   help** still work
 
 ### Commands
-![Alt text](https://cdn.discordapp.com/attachments/288695210723246080/347717277380116481/unknown.png)
+![Alt text](https://cdn.discordapp.com/attachments/281840832544505857/359229652339916800/DiscordCanary_2017-09-18_08-49-58.png)
 ### Invite link and support server
 [invite link](https://discordapp.com/oauth2/authorize?&client_id=327144735359762432&scope=bot&permissions=2146950271)
 
