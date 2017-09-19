@@ -1,14 +1,10 @@
 ### Generic
 | Command             | Parameter                 | example               | description               |
 | ---                 | :---------------:         |   ---                 |     ---                   | 
-| addtag | `tagname` | `f!addtag Felix` | adds a tag with the content you gave it after you used this command |
-| afk | `-remove`<br/>  | `f!afk -remove` <br/> `f!afk going to sleep` | removes the afk message <br> sets the afk message |
-| deletetag | `tagname` | `f!deletetag Felix` | deletes a tag |
-| edittag | `tagname` | `f!edittag Felix` | you choose the tag you want to edit and then edits the tag afterward |
+| account | | `f!account` | this is where you can reset your data or change some of your data privacy (only stuff related to Felix ofc) | 
+| afk | `text`<br/>  | `f!afk` <br/> `f!afk sleeps` | removes the afk message if its already enabled <br> sets the afk message. Input can be empty |
+| bot | | `f!bot` | Displays info about the bot |
 | help |  <br> `command` | `f!help` <br> `f!help help` | shows the categories and their commands <br> shows a detailed help about the command |
-| iam | <br> `role` | `f!iam` <br> `f!iam nsfw` | shows a list of available roles <br> the user gets the nsfw role if it's in the list of available roles |
-| iamnot | <br> `role` | `f!iamnot` <br> `f!iamnot nsfw` | shows the list of available roles <br> the user removes the nsfw role |
+| invite | | `f!invite` | Gives the invite link for Felix |
 | ping | | `f!ping` | Displays the ping of the bot | 
-| sinfo | | `f!sinfo` | Displays info about the server |
-| stats | | `f!stats` | Displays some info about Felix |
 | uinfo | <br> `@mention` | `f!uinfo` <br> `f!uinfo @Paradox` | Displays info about yourself <br> Displays info about a user |
