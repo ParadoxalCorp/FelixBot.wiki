@@ -2,12 +2,12 @@
 
 **Commands**
 * [Generic](https://github.com/ParadoxOrigins/FelixBot/wiki/Generic) 
+* [Misc](https://github.com/ParadoxOrigins/FelixBot/wiki/Miscellaneous)
 * [Image](https://github.com/ParadoxOrigins/FelixBot/wiki/Image)
 * [Utility](https://github.com/ParadoxOrigins/FelixBot/wiki/Utility)
 * [Fun](https://github.com/ParadoxOrigins/FelixBot/wiki/Fun) 
 * [Moderation](https://github.com/ParadoxOrigins/FelixBot/wiki/Moderation)
 * [Settings](https://github.com/ParadoxOrigins/FelixBot/wiki/Settings)
-* [Miscellaneous ](https://github.com/ParadoxOrigins/FelixBot/wiki/Miscellaneous)
 
 **Installation**
 * [Linux](https://github.com/ParadoxOrigins/FelixBot/wiki/Linux) 
