@@ -16,6 +16,10 @@ you can write commands with more than one space between each other, for example 
 ### 5. Why does Felix not answer any of my commands?
 Check if you gave him enough permissions
 
+### 6. What do `user resolvable` means in commands? 
+usage example help
+=> Anything that can be resolved to a member of the server, that includes mentions, usernames, partial usernames, or ids
+
 ### 6. Can I use Felix's code?
 * Can i download the source, run it myself, change the bot name and the bot pfp then claim it as my bot?
 > No
