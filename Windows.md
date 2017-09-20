@@ -8,6 +8,6 @@
 
 4. open command prompt in the folder and type `npm install`
 
-5. create a file in the folder `database` called `database.json` and follow the schema which `database.exmaple.json` is showing. <br> you will need to replace the values with the correct api keys and bot token
+5. create a file in the folder `config` called `config.json` and follow the schema which `config.exmaple.json` is showing. <br> you will need to replace the values with the correct api keys and bot token
 
 6. you can now run the bot by running the command `node index`
