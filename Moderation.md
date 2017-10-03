@@ -10,8 +10,8 @@
 
 ### Additional information about the permission system
 1. Permission priority
-     - Administrator pemrission > user > role > Channel > Server
-     - Administrator pemrission > false / nothing > true
+     - Administrator permission > user > role > Channel > Server
+     - Administrator permission > false / nothing > true
      - Commands > categories
 
 2. Ways to set a permission
