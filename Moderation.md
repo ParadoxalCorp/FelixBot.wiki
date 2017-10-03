@@ -12,6 +12,7 @@
 1. Permission priority
      - Administrator pemrission > user > role > Channel > Server
      - Administrator pemrission > false / nothing > true
+     - Commands > categories
 
 2. Ways to set a permission
      - `f!sp generic* false` disables all the commands in a category 
