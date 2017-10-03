@@ -10,9 +10,9 @@
 
 ### Additional information about the permission system
 1. Permission priority
-     - user > role > Channel > Server
-     - false / nothing > true
+     - Administrator pemrission > user > role > Channel > Server
+     - Administrator pemrission > false / nothing > true
 
 2. Ways to set a permission
      - `f!sp generic* false` disables all the commands in a category 
-     - `f!sp ping false` disables that specific command
+     - `f!sp ping false` disable that specific command
