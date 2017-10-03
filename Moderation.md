@@ -7,3 +7,12 @@
 | `removepermission`<br>`removeperm`<br>`rp` | <br>`-c (channel(s))`<br>`-r (role(s))`<br>`-u (user(s))`| `f!rp ping` <br> `f!rp ping -r Moderators` <br> `f!rp ping -u resolvable(s)` <br> `f!rp ping -c general` | Remove the permission from the server level <br> Remove the permission of the role `Moderators`<br> Remove the permission from the user <br> Removes the permission of the channel `#general`|
 |`setpermission`<br>`setperm`<br>`sp`|<br>`-c (channel(s))`<br>`-r (role(s))`<br>`-u (user(s))`| `f!sp ping`<br>`f!sp ping -r Moderators`<br>`f!sp ping -u resolvable(s)`<br>`f!sp ping -c general` | Adds the permission to the server permission<br>Adds the permission of the role `Moderators`<br>Adds the permission to the user<br>Adds the permission of the channel `#general`|
 | settings| | `f!settings` | you choose to reset prefix, permissions or everything
+
+### Additional information about the permission system
+1. Permission priority
+     - user > role > Channel > Server
+     - false / nothing > true
+
+2. Ways to set a permission
+     - `f!sp generic* false` disables all the commands in a category 
+     - `f!sp ping false` disables that specific command
