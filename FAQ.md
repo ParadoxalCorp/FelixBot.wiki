@@ -4,19 +4,14 @@ wew
 ### 2. Can I request a feature?
 Yeah, as long as it's not a music feature :^)
 
-### 3. what does the levels mean with the setLevel command?
-Level 0: The user cant use any commands besides help <br>
-Level 1: The user can use every command besides moderation and settings one <br>
-Level 2: The user can use every command
-
-### 4. How does Felix differentiate from most bots?
+### 3. How does Felix differentiate from most bots?
 you can write commands in lowercase/uppercase / mixed
 you can write commands with more than one space between each other, for example, will f!help       help still work
 
-### 5. Why does Felix not answer any of my commands?
+### 4. Why does Felix not answer any of my commands?
 Check if you gave him enough permissions
 
-### 6. What does `user_resolvable` means in commands? 
+### 5. What does `user_resolvable` means in commands? 
 usage example help
 => Anything that can be resolved to a member of the server, that includes mentions, usernames, partial usernames, or ids
 
