@@ -6,7 +6,7 @@
 
 3. download [the `Current` nodejs version with latest features](https://nodejs.org/en/) and install it
 
-4. open command prompt in the folder and type `npm install`
+4. open command prompt in the folder and type `npm install`, once its done, open command prompt in the folder `paradoxal-d.js` and type `npm install` again
 
 5. create a file in the folder `config` called `config.json` and follow the schema which `config.example.json` is showing. <br> you will need to replace the values with the correct api keys and bot token
 
