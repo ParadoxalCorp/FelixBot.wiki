@@ -9,3 +9,5 @@
 5. go into the folder `config` and then type `vim config.json` and follow the schema which `config.example.json` is showing. <br> you will need to replace the values with the correct api keys and bot token. When you are done typing that in vim, save the file and exit by pressing `ESC` and typing `:wq`, if you want to say in another look at some different possibilities at [this link](http://vim.wikia.com/wiki/Saving_a_file) 
 
 6. you can now run the bot by running the command `node index`
+
+7. If any errors occur, use common sense.
