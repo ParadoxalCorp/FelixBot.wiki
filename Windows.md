@@ -11,3 +11,5 @@
 5. create a file in the folder `config` called `config.json` and follow the schema which `config.example.json` is showing. <br> you will need to replace the values with the correct api keys and bot token
 
 6. you can now run the bot by running the command `node index`
+
+7. If any errors occur, use common sense.
