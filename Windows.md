@@ -12,4 +12,4 @@
 
 6. you can now run the bot by running the command `node index`
 
-7. If any errors occur, use common sense.
+FYI - use common sense when you set up the bot
