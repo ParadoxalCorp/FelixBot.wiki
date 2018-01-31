@@ -1,15 +1,15 @@
 * [FAQ](https://github.com/ParadoxOrigins/FelixBot/wiki/FAQ)
 
 **Commands**
-* [Generic](https://github.com/ParadoxOrigins/FelixBot/wiki/Generic) 
-* [Misc](https://github.com/ParadoxOrigins/FelixBot/wiki/Miscellaneous)
-* [Image](https://github.com/ParadoxOrigins/FelixBot/wiki/Image)
-* [Utility](https://github.com/ParadoxOrigins/FelixBot/wiki/Utility)
-* [Fun](https://github.com/ParadoxOrigins/FelixBot/wiki/Fun) 
-* [Moderation](https://github.com/ParadoxOrigins/FelixBot/wiki/Moderation)
-* [Settings](https://github.com/ParadoxOrigins/FelixBot/wiki/Settings)
+* [Generic](https://github.com/ParadoxalCorp/FelixBot/wiki/Generic) 
+* [Misc](https://github.com/ParadoxalCorp/FelixBot/wiki/Miscellaneous)
+* [Image](https://github.com/ParadoxalCorp/FelixBot/wiki/Image)
+* [Utility](https://github.com/ParadoxalCorp/FelixBot/wiki/Utility)
+* [Fun](https://github.com/ParadoxalCorp/FelixBot/wiki/Fun) 
+* [Moderation](https://github.com/ParadoxalCorp/FelixBot/wiki/Moderation)
+* [Settings](https://github.com/ParadoxalCorp/FelixBot/wiki/Settings)
 
 **Installation**
-* [Linux](https://github.com/ParadoxOrigins/FelixBot/wiki/Linux) 
-* [Windows](https://github.com/ParadoxOrigins/FelixBot/wiki/Windows)
-* [api keys](https://github.com/ParadoxOrigins/FelixBot/wiki/api-key)
+* [Linux](https://github.com/ParadoxalCorp/FelixBot/wiki/Linux) 
+* [Windows](https://github.com/ParadoxalCorp/FelixBot/wiki/Windows)
+* [api keys](https://github.com/ParadoxalCorp/FelixBot/wiki/api-key)
