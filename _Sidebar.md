@@ -1,4 +1,4 @@
-* [FAQ](https://github.com/ParadoxOrigins/FelixBot/wiki/FAQ)
+* [FAQ](https://github.com/ParadoxalCorp/FelixBot/wiki/FAQ)
 
 **Commands**
 * [Generic](https://github.com/ParadoxalCorp/FelixBot/wiki/Generic) 
