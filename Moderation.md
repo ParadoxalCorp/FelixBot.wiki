@@ -46,7 +46,9 @@ and click on `Copy ID`
 ### Tags
 
 You can set a custom message to be sent when a user is warned for advertising, here are the tags you can currently use:
+
 `%WARNCOUNT%` The total count of warns the user has
+
 `%GUILD%` The name of the server the user has just been warned in
 
 ## Felix's mute system
